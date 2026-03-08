@@ -1,0 +1,84 @@
+# Brazilian Portuguese Study Notes — Mixed & Messy
+# (Intentionally raw — simulating real user input)
+
+---
+
+greetings stuff
+oi = hi (casual)
+olá = hello (formal-ish)
+tudo bem? means like "everything good?" people say tudo bom back or tudo ótimo
+bom dia / boa tarde / boa noite — morning afternoon night
+
+---
+
+ser vs estar — THIS IS CONFUSING
+both mean "to be" but...
+ser = permanent things. like nationality, identity. Eu sou brasileiro.
+estar = temporary. Estou cansado (I'm tired). Estou em casa.
+but wait — estar is also for location even if permanent??? like "O banco está na rua principal"
+exceptions everywhere ugh
+
+---
+
+Numbers (I keep forgetting these)
+1 = um/uma
+2 = dois/duas  (feminine dois!!)
+3 = três
+4 = quatro
+5 = cinco
+10 = dez
+20 = vinte
+100 = cem (but cento when there's more after it, like cento e vinte)
+1000 = mil
+
+---
+
+Common verbs — present tense (eu form only for now)
+falar (to speak) → eu falo
+comer (to eat) → eu como
+ir (to go) → eu vou (IRREGULAR)
+ter (to have) → eu tenho (irregular)
+querer (to want) → eu quero
+poder (can/to be able) → eu posso
+fazer (to do/make) → eu faço
+
+---
+
+food vocab, quick list
+pão = bread
+arroz = rice
+feijão = beans (arroz com feijão = staple dish!!)
+frango = chicken
+carne = meat/beef
+água = water
+suco = juice
+café = coffee (also the word for café the place)
+sobremesa = dessert
+
+---
+
+Pronunciation notes (hard to make flashcards of this but trying)
+ã / ão = nasal sound, no English equivalent. "não" sounds like "nowng" kinda
+lh = like the lli in "million" → filho (son) = FEE-lyo
+nh = like ñ in Spanish → vinho (wine) = VEE-nyo
+r at start of word = guttural h sound in Brazilian. "Rio" = HEE-oh
+x can be sh sound → caixa (box) = KAI-sha
+
+---
+
+phrases I actually use
+Não entendo = I don't understand
+Pode repetir? = Can you repeat?
+Fala mais devagar, por favor = speak more slowly please
+Onde fica o banheiro? = where is the bathroom
+Quanto custa? = how much does it cost?
+Me chamo ___ / Meu nome é ___ = my name is ___
+
+---
+
+grammar — definite articles
+masculine: o (singular) os (plural)
+feminine: a (singular) as (plural)
+o livro = the book, a mesa = the table
+contractions with em: em + o = no, em + a = na
+contractions with de: de + o = do, de + a = da
