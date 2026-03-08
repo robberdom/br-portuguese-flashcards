@@ -1,8 +1,8 @@
 # v1 Live Output
 
 **Model:** llama-3.3-70b-versatile  
-**Timestamp:** 2026-03-08T09:05:56.854130  
-**Tokens used:** 1728  
+**Timestamp:** 2026-03-08T09:24:22.314974  
+**Tokens used:** 1714  
 **Cards generated:** ~0
 
 ---
@@ -31,7 +31,7 @@ Back: Permanent things (e.g., nationality, identity)
 Example: Eu sou brasileiro
 2. Front: Estar
 Back: Temporary things (e.g., emotions, location)
-Examples: Estou cansado, Estou em casa
+Example: Estou cansado, Estou em casa
 3. Front: Estar (location)
 Back: Used for location, even if permanent
 Example: O banco está na rua principal
@@ -57,22 +57,22 @@ Back: Cem (cento when followed by another number)
 9. Front: 1000
 Back: Mil
 
-**Common Verbs**
+**Common Verbs (Present Tense)**
 
 1. Front: Falar
-Back: To speak (eu form: eu falo)
+Back: To speak, Eu falo
 2. Front: Comer
-Back: To eat (eu form: eu como)
+Back: To eat, Eu como
 3. Front: Ir
-Back: To go (eu form: eu vou, irregular)
+Back: To go, Eu vou (irregular)
 4. Front: Ter
-Back: To have (eu form: eu tenho, irregular)
+Back: To have, Eu tenho (irregular)
 5. Front: Querer
-Back: To want (eu form: eu quero)
+Back: To want, Eu quero
 6. Front: Poder
-Back: Can/to be able (eu form: eu posso)
+Back: Can/to be able, Eu posso
 7. Front: Fazer
-Back: To do/make (eu form: eu faço)
+Back: To do/make, Eu faço
 
 **Food Vocabulary**
 
@@ -132,16 +132,16 @@ Back: My name is ___
 
 1. Front: o (masculine, singular)
 Back: The
-Example: o livro (the book)
+Example: O livro (the book)
 2. Front: os (masculine, plural)
 Back: The
-Example: os livros (the books)
+Example: Os livros (the books)
 3. Front: a (feminine, singular)
 Back: The
-Example: a mesa (the table)
+Example: A mesa (the table)
 4. Front: as (feminine, plural)
 Back: The
-Example: as mesas (the tables)
+Example: As mesas (the tables)
 5. Front: em + o
 Back: no (contraction)
 6. Front: em + a
